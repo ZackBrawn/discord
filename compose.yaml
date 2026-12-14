@@ -1,0 +1,14 @@
+services:
+  bot:
+    build: .
+    image: ${BOT_IMAGE:-ghcr.io/zackbrawn/discord:latest}
+    container_name: discord
+    restart: unless-stopped
+    init: true
+    env_file:
+      - .env
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,10 @@
+.env
+bot_token.txt
+discord_guild_id.txt
+discord_messages.json
+discord_owner_id.txt
+bot.log
+Archive/
+.venv-wsl/
+__pycache__/
+*.pyc
